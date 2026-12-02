@@ -1,13 +1,19 @@
 {
-  "status": "SUCCESS",
-  "run_type": "PREMARKET",
-  "generated_at_utc": "2026-12-02T11:32:36.908868+00:00",
+  "status": "PARTIAL",
+  "run_type": "CLOSE",
+  "generated_at_utc": "2026-12-02T16:56:01.431040+00:00",
   "quality": {
     "schema_version": 1,
-    "status": "SUCCESS",
+    "status": "PARTIAL",
     "publishable": true,
-    "official_signal_eligible": true,
-    "issues": [],
+    "official_signal_eligible": false,
+    "issues": [
+      {
+        "component": "timing",
+        "code": "CLOSE_BEFORE_VALIDATION_WINDOW",
+        "severity": "warning"
+      }
+    ],
     "expected_dates": {
       "us_daily": "2026-12-01",
       "us_weekly": "2026-11-27",
@@ -23,14 +29,14 @@
       "korea_flow:000660": "2026-12-02"
     },
     "timing": {
-      "checked_at_utc": "2026-12-02T11:31:52.704435+00:00",
-      "run_type": "PREMARKET",
+      "checked_at_utc": "2026-12-02T16:55:23.855123+00:00",
+      "run_type": "CLOSE",
       "schedule_delay_seconds": null,
       "schedule_delay_note": "Exact scheduler trigger timestamp is not provided; delay is not inferred.",
       "exchange_open_utc": "2026-12-02T14:30:00+00:00",
       "exchange_close_utc": "2026-12-02T21:00:00+00:00",
-      "window_status": "WITHIN_WINDOW",
-      "completed_at_utc": "2026-12-02T11:32:34.404419+00:00"
+      "window_status": "CLOSE_BEFORE_VALIDATION_WINDOW",
+      "completed_at_utc": "2026-12-02T16:55:59.262124+00:00"
     },
     "price_basis": "yahoo_quote_close_no_dividend_adjustment",
     "independent_SOXL_price_provider": true,
