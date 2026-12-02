@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL",
+  "status": "SUCCESS",
   "steps": {
     "semiconductor": "success",
     "sector_collect": "success",
@@ -7,57 +7,41 @@
   },
   "quality": {
     "schema_version": 1,
-    "status": "PARTIAL",
+    "status": "SUCCESS",
     "publishable": true,
-    "official_signal_eligible": false,
-    "issues": [
-      {
-        "component": "timing",
-        "code": "CLOSE_BEFORE_VALIDATION_WINDOW",
-        "severity": "warning"
-      },
-      {
-        "component": "korea_flow:005930",
-        "code": "UNAVAILABLE",
-        "severity": "warning"
-      },
-      {
-        "component": "korea_flow:000660",
-        "code": "UNAVAILABLE",
-        "severity": "warning"
-      }
-    ],
+    "official_signal_eligible": true,
+    "issues": [],
     "expected_dates": {
-      "us_daily": "2026-11-30",
+      "us_daily": "2026-12-01",
       "us_weekly": "2026-11-27",
       "us_weekly_session": "2026-11-27",
-      "korea_flow": "2026-12-01"
+      "korea_flow": "2026-12-02"
     },
     "observed_dates": {
       "weekly_scores": "2026-11-27",
-      "sector_daily": "2026-11-30",
+      "sector_daily": "2026-12-01",
       "sector_weekly": "2026-11-27",
-      "daily_shock": "2026-11-30",
-      "korea_flow:005930": null,
-      "korea_flow:000660": null
+      "daily_shock": "2026-12-01",
+      "korea_flow:005930": "2026-12-02",
+      "korea_flow:000660": "2026-12-02"
     },
     "timing": {
-      "checked_at_utc": "2026-12-01T10:02:41.856765+00:00",
-      "run_type": "CLOSE",
+      "checked_at_utc": "2026-12-02T11:31:52.704435+00:00",
+      "run_type": "PREMARKET",
       "schedule_delay_seconds": null,
       "schedule_delay_note": "Exact scheduler trigger timestamp is not provided; delay is not inferred.",
-      "exchange_open_utc": "2026-12-01T14:30:00+00:00",
-      "exchange_close_utc": "2026-12-01T21:00:00+00:00",
-      "window_status": "CLOSE_BEFORE_VALIDATION_WINDOW",
-      "completed_at_utc": "2026-12-01T10:05:10.932664+00:00"
+      "exchange_open_utc": "2026-12-02T14:30:00+00:00",
+      "exchange_close_utc": "2026-12-02T21:00:00+00:00",
+      "window_status": "WITHIN_WINDOW",
+      "completed_at_utc": "2026-12-02T11:32:34.404419+00:00"
     },
     "price_basis": "yahoo_quote_close_no_dividend_adjustment",
     "independent_SOXL_price_provider": true,
     "independent_price_mode": "verified_tail_only_requires_quote_close_reference",
     "independent_price_usage": []
   },
-  "run_type": "CLOSE",
-  "generated_at_utc": "2026-12-01T10:05:12.833127+00:00",
+  "run_type": "PREMARKET",
+  "generated_at_utc": "2026-12-02T11:32:36.908868+00:00",
   "semiconductor": {
     "weekly_results": "latest/weekly_results.csv",
     "daily_shock": "latest/daily_shock_latest.json",
