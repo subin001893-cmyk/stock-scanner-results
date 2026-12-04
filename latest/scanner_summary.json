@@ -13,17 +13,7 @@
     "issues": [
       {
         "component": "timing",
-        "code": "CLOSE_BEFORE_VALIDATION_WINDOW",
-        "severity": "warning"
-      },
-      {
-        "component": "korea_flow:005930",
-        "code": "UNAVAILABLE",
-        "severity": "warning"
-      },
-      {
-        "component": "korea_flow:000660",
-        "code": "UNAVAILABLE",
+        "code": "PREMARKET_WINDOW_MISSED",
         "severity": "warning"
       }
     ],
@@ -38,26 +28,26 @@
       "sector_daily": "2026-12-03",
       "sector_weekly": "2026-11-27",
       "daily_shock": "2026-12-03",
-      "korea_flow:005930": null,
-      "korea_flow:000660": null
+      "korea_flow:005930": "2026-12-04",
+      "korea_flow:000660": "2026-12-04"
     },
     "timing": {
-      "checked_at_utc": "2026-12-04T10:43:53.506971+00:00",
-      "run_type": "CLOSE",
+      "checked_at_utc": "2026-12-04T21:20:01.697541+00:00",
+      "run_type": "PREMARKET",
       "schedule_delay_seconds": null,
       "schedule_delay_note": "Exact scheduler trigger timestamp is not provided; delay is not inferred.",
       "exchange_open_utc": "2026-12-04T14:30:00+00:00",
       "exchange_close_utc": "2026-12-04T21:00:00+00:00",
-      "window_status": "CLOSE_BEFORE_VALIDATION_WINDOW",
-      "completed_at_utc": "2026-12-04T10:46:24.652614+00:00"
+      "window_status": "PREMARKET_WINDOW_MISSED",
+      "completed_at_utc": "2026-12-04T21:20:43.449086+00:00"
     },
     "price_basis": "yahoo_quote_close_no_dividend_adjustment",
     "independent_SOXL_price_provider": true,
     "independent_price_mode": "verified_tail_only_requires_quote_close_reference",
     "independent_price_usage": []
   },
-  "run_type": "CLOSE",
-  "generated_at_utc": "2026-12-04T10:46:26.598932+00:00",
+  "run_type": "PREMARKET",
+  "generated_at_utc": "2026-12-04T21:20:45.934334+00:00",
   "semiconductor": {
     "weekly_results": "latest/weekly_results.csv",
     "daily_shock": "latest/daily_shock_latest.json",
