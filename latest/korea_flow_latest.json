@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T02:58:08.898589+00:00",
+  "collected_at": "2026-12-08T02:45:24.352129+00:00",
   "score_impact": "none",
   "definition": "buy shares minus sell shares as reported by Naver; not KRW",
   "stocks": [
@@ -7,31 +7,31 @@
       "code": "005930",
       "name": "삼성전자",
       "status": "OK",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "source": "Naver Finance",
       "unit": "shares",
       "url": "https://finance.naver.com/item/frgn.naver?code=005930",
-      "foreign_net_1d_shares": -1445033,
-      "foreign_net_5d_shares": 9487207,
-      "foreign_net_20d_shares": 4579366,
-      "institution_net_1d_shares": 1871819,
-      "institution_net_5d_shares": 2038316,
-      "institution_net_20d_shares": 6107445
+      "foreign_net_1d_shares": -709841,
+      "foreign_net_5d_shares": 3637142,
+      "foreign_net_20d_shares": 4328239,
+      "institution_net_1d_shares": -219065,
+      "institution_net_5d_shares": 2886481,
+      "institution_net_20d_shares": 4378515
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "status": "OK",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "source": "Naver Finance",
       "unit": "shares",
       "url": "https://finance.naver.com/item/frgn.naver?code=000660",
-      "foreign_net_1d_shares": -620930,
-      "foreign_net_5d_shares": 913961,
-      "foreign_net_20d_shares": -877185,
-      "institution_net_1d_shares": 57172,
-      "institution_net_5d_shares": -1728374,
-      "institution_net_20d_shares": -2742268
+      "foreign_net_1d_shares": -280069,
+      "foreign_net_5d_shares": -560605,
+      "foreign_net_20d_shares": -1158247,
+      "institution_net_1d_shares": -379567,
+      "institution_net_5d_shares": -1370664,
+      "institution_net_20d_shares": -3100966
     }
   ]
 }
