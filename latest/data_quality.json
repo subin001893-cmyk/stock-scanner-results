@@ -5,13 +5,8 @@
   "official_signal_eligible": false,
   "issues": [
     {
-      "component": "korea_flow:005930",
-      "code": "UNAVAILABLE",
-      "severity": "warning"
-    },
-    {
-      "component": "korea_flow:000660",
-      "code": "UNAVAILABLE",
+      "component": "timing",
+      "code": "CLOSE_BEFORE_VALIDATION_WINDOW",
       "severity": "warning"
     }
   ],
@@ -26,18 +21,18 @@
     "sector_daily": "2026-12-14",
     "sector_weekly": "2026-12-11",
     "daily_shock": "2026-12-14",
-    "korea_flow:005930": null,
-    "korea_flow:000660": null
+    "korea_flow:005930": "2026-12-15",
+    "korea_flow:000660": "2026-12-15"
   },
   "timing": {
-    "checked_at_utc": "2026-12-15T10:30:50.261034+00:00",
-    "run_type": "PREMARKET",
+    "checked_at_utc": "2026-12-15T15:32:43.294446+00:00",
+    "run_type": "CLOSE",
     "schedule_delay_seconds": null,
     "schedule_delay_note": "Exact scheduler trigger timestamp is not provided; delay is not inferred.",
     "exchange_open_utc": "2026-12-15T14:30:00+00:00",
     "exchange_close_utc": "2026-12-15T21:00:00+00:00",
-    "window_status": "WITHIN_WINDOW",
-    "completed_at_utc": "2026-12-15T10:37:06.259593+00:00"
+    "window_status": "CLOSE_BEFORE_VALIDATION_WINDOW",
+    "completed_at_utc": "2026-12-15T15:36:54.156507+00:00"
   },
   "price_basis": "yahoo_quote_close_no_dividend_adjustment",
   "independent_SOXL_price_provider": true,
