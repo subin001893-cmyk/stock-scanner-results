@@ -9,41 +9,8 @@
     "volume_ratio": 1.5,
     "volume_window": 20
   },
-  "generated_at": "2026-12-15T15:34:33.597660+00:00",
+  "generated_at": "2026-12-16T06:20:36.941542+00:00",
   "scope": "daily close, not intraday; breadth is four-stock sample",
-  "status": "PERSISTENT_SHOCK",
-  "asof": "2026-12-14",
-  "metrics": {
-    "SOXX_return_1d": -0.0328224253,
-    "SOXX_return_1d_threshold": -0.0548130956,
-    "SOXX_return_3d": -0.045665823,
-    "SOXX_return_3d_threshold": -0.0890745254,
-    "SPY_return_1d": -0.0111443315,
-    "SPY_return_1d_threshold": -0.0154151032,
-    "SPY_return_3d": -0.0376957673,
-    "SPY_return_3d_threshold": -0.0254794402,
-    "SOXL_return_1d": -0.0895345538,
-    "SOXL_return_1d_threshold": -0.1618839532,
-    "SOXL_return_3d": -0.1481276079,
-    "SOXL_return_3d_threshold": -0.2634326981,
-    "price_shock": true,
-    "vix_level": 24.61,
-    "vix_change_1d": 0.0584946237,
-    "vix_threshold": 0.1412604647,
-    "vix_shock": false,
-    "declining_fraction": 1.0,
-    "median_volume_ratio": 0.9153583962,
-    "breadth_shock": false,
-    "shock_count": 1,
-    "status": "PERSISTENT_SHOCK",
-    "shock_streak_sessions": 3
-  },
-  "credit": {
-    "status": "LAGGED",
-    "observation_date": "2026-12-11",
-    "previous_observation_date": "2026-12-10",
-    "hy_oas_percent": 3.8,
-    "change_bp": 4.0000000000000036,
-    "included_in_shock_count": false
-  }
+  "status": "UNAVAILABLE",
+  "reason": "DataQualityError"
 }
