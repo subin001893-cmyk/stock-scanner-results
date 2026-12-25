@@ -1,66 +1,40 @@
 {
-  "status": "FAILED",
-  "run_type": "CLOSE",
-  "generated_at_utc": "2026-12-25T01:50:23.312677+00:00",
+  "status": "SUCCESS",
+  "run_type": "PREMARKET",
+  "generated_at_utc": "2026-12-25T19:12:07.224312+00:00",
   "quality": {
     "schema_version": 1,
-    "status": "FAILED",
-    "publishable": false,
-    "official_signal_eligible": false,
-    "issues": [
-      {
-        "component": "sector_collect",
-        "code": "EXECUTION_CANCELLED",
-        "severity": "error"
-      },
-      {
-        "component": "sector_scan",
-        "code": "EXECUTION_SKIPPED",
-        "severity": "error"
-      },
-      {
-        "component": "sector",
-        "code": "FileNotFoundError",
-        "severity": "error"
-      },
-      {
-        "component": "daily_shock",
-        "code": "UNAVAILABLE_OR_WARMUP",
-        "severity": "warning"
-      },
-      {
-        "component": "credit_context",
-        "code": "UNAVAILABLE",
-        "severity": "warning"
-      }
-    ],
+    "status": "SUCCESS",
+    "publishable": true,
+    "official_signal_eligible": true,
+    "issues": [],
     "expected_dates": {
       "us_daily": "2026-12-24",
-      "us_weekly": "2026-12-18",
-      "us_weekly_session": "2026-12-18",
+      "us_weekly": "2026-12-25",
+      "us_weekly_session": "2026-12-24",
       "korea_flow": "2026-12-24"
     },
     "observed_dates": {
-      "weekly_scores": "2026-12-18",
-      "daily_shock": null,
+      "weekly_scores": "2026-12-25",
+      "sector_daily": "2026-12-24",
+      "sector_weekly": "2026-12-25",
+      "daily_shock": "2026-12-24",
       "korea_flow:005930": "2026-12-24",
       "korea_flow:000660": "2026-12-24"
     },
     "timing": {
-      "checked_at_utc": "2026-12-25T01:30:31.645183+00:00",
-      "run_type": "CLOSE",
+      "checked_at_utc": "2026-12-25T19:10:46.071156+00:00",
+      "run_type": "PREMARKET",
       "schedule_delay_seconds": null,
       "schedule_delay_note": "Exact scheduler trigger timestamp is not provided; delay is not inferred.",
-      "exchange_open_utc": "2026-12-24T14:30:00+00:00",
-      "exchange_close_utc": "2026-12-24T18:00:00+00:00",
-      "window_status": "WITHIN_WINDOW",
-      "completed_at_utc": "2026-12-25T01:50:21.334850+00:00"
+      "window_status": "NON_TRADING_DAY",
+      "completed_at_utc": "2026-12-25T19:12:05.902355+00:00"
     },
     "price_basis": "yahoo_quote_close_no_dividend_adjustment",
     "independent_SOXL_price_provider": true,
     "independent_price_mode": "verified_tail_only_requires_quote_close_reference",
     "independent_price_usage": []
   },
-  "result_package_replaced": false,
+  "result_package_replaced": true,
   "note": "When false, latest/ remains the previous published result; check its own as-of date."
 }
