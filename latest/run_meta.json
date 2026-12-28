@@ -1,12 +1,12 @@
 {
   "workflow": "Stock Scanner",
-  "run_type": "CLOSE",
-  "workflow_run_id": "51877432864",
-  "workflow_run_number": "162",
+  "run_type": "PREMARKET",
+  "workflow_run_id": "52405655109",
+  "workflow_run_number": "163",
   "workflow_attempt": "1",
   "event_name": "schedule",
-  "schedule": "30 21 * * 1-5",
+  "schedule": "0 13 * * 1-5",
   "commit_sha": "50a50c47c58b44f000256e9a5e5330761ebd9c15",
   "repository": "subin001893-cmyk/stock-scanner",
-  "generated_at_utc": "2026-12-26T01:27:25.726484+00:00"
+  "generated_at_utc": "2026-12-28T23:10:16.734692+00:00"
 }
