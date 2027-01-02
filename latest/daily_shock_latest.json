@@ -9,7 +9,7 @@
     "volume_ratio": 1.5,
     "volume_window": 20
   },
-  "generated_at": "2027-01-01T20:39:50.125007+00:00",
+  "generated_at": "2027-01-02T02:06:12.655228+00:00",
   "scope": "daily close, not intraday; breadth is four-stock sample",
   "status": "NO_SHOCK",
   "asof": "2026-12-31",
